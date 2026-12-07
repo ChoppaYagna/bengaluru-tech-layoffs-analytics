@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="1100" height="560" rx="24" fill="#FFFFFF"/>
+<text x="36" y="48" font-family="Segoe UI,Arial" font-size="30" font-weight="700" fill="#0B1F3A">Top companies by reported layoffs</text>
+<text x="36" y="78" font-family="Segoe UI,Arial" font-size="17" fill="#64748B">All reported events grouped by company</text>
+<text x="236" y="129.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Byju&#x27;s</text>
+<rect x="250" y="110.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="110.0" width="696.4" height="26.5" rx="8" fill="#0EA5A4"/>
+<text x="956.4" y="129.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">5,500</text>
+<text x="236" y="167.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Swiggy</text>
+<rect x="250" y="148.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="148.5" width="415.3" height="26.5" rx="8" fill="#F97316"/>
+<text x="675.3" y="167.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">3,280</text>
+<text x="236" y="206.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Ola</text>
+<rect x="250" y="187.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="187.0" width="377.3" height="26.5" rx="8" fill="#7C3AED"/>
+<text x="637.3" y="206.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">2,980</text>
+<text x="236" y="244.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Unacademy</text>
+<rect x="250" y="225.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="225.5" width="221.6" height="26.5" rx="8" fill="#F5B301"/>
+<text x="481.6" y="244.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,750</text>
+<text x="236" y="283.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Flipkart</text>
+<rect x="250" y="264.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="264.0" width="207.7" height="26.5" rx="8" fill="#0891B2"/>
+<text x="467.7" y="283.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,640</text>
+<text x="236" y="321.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Livspace</text>
+<rect x="250" y="302.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="302.5" width="196.3" height="26.5" rx="8" fill="#DB2777"/>
+<text x="456.3" y="321.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,550</text>
+<text x="236" y="360.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Ola Electric</text>
+<rect x="250" y="341.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="341.0" width="189.9" height="26.5" rx="8" fill="#16A34A"/>
+<text x="449.9" y="360.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,500</text>
+<text x="236" y="398.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Vedantu</text>
+<rect x="250" y="379.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="379.5" width="140.4" height="26.5" rx="8" fill="#2563EB"/>
+<text x="400.4" y="398.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,109</text>
+<text x="236" y="437.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">ShareChat</text>
+<rect x="250" y="418.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="418.0" width="121.3" height="26.5" rx="8" fill="#9333EA"/>
+<text x="381.3" y="437.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">958</text>
+<text x="236" y="475.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Curefit</text>
+<rect x="250" y="456.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="456.5" width="116.5" height="26.5" rx="8" fill="#EA580C"/>
+<text x="376.5" y="475.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">920</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "rows_received": 201,
+  "rows_outside_bengaluru_removed": 0,
+  "invalid_rows_removed": 0,
+  "duplicate_rows_removed": 0,
+  "rows_after_cleaning": 201,
+  "companies": 126,
+  "industries": 23,
+  "layoff_events": 201,
+  "events_with_reported_headcount": 155,
+  "events_without_reported_headcount": 46,
+  "total_employees_laid_off": 36735,
+  "average_employees_per_reported_event": 237.0,
+  "largest_single_event": 2500,
+  "date_from": "2020-03-19",
+  "date_to": "2026-07-28"
+}

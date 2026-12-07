@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="1100" height="560" rx="24" fill="#FFFFFF"/>
+<text x="36" y="48" font-family="Segoe UI,Arial" font-size="30" font-weight="700" fill="#0B1F3A">Reported layoffs by year</text>
+<text x="36" y="78" font-family="Segoe UI,Arial" font-size="17" fill="#64748B">Bengaluru-headquartered tech companies • disclosed headcounts only</text>
+<rect x="115.5" y="285.8" width="83.3" height="204.2" rx="10" fill="#0EA5A4"/>
+<text x="157.1" y="275.8" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">6,417</text>
+<text x="157.1" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2020</text>
+<rect x="249.8" y="474.7" width="83.3" height="15.3" rx="10" fill="#F97316"/>
+<text x="291.4" y="464.7" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">480</text>
+<text x="291.4" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2021</text>
+<rect x="384.1" y="146.2" width="83.3" height="343.8" rx="10" fill="#7C3AED"/>
+<text x="425.7" y="136.2" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">10,803</text>
+<text x="425.7" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2022</text>
+<rect x="518.4" y="190.5" width="83.3" height="299.5" rx="10" fill="#F5B301"/>
+<text x="560.0" y="180.5" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">9,411</text>
+<text x="560.0" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2023</text>
+<rect x="652.7" y="347.3" width="83.3" height="142.7" rx="10" fill="#0891B2"/>
+<text x="694.3" y="337.3" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">4,486</text>
+<text x="694.3" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2024</text>
+<rect x="786.9" y="387.1" width="83.3" height="102.9" rx="10" fill="#DB2777"/>
+<text x="828.6" y="377.1" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">3,233</text>
+<text x="828.6" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2025</text>
+<rect x="921.2" y="429.4" width="83.3" height="60.6" rx="10" fill="#16A34A"/>
+<text x="962.9" y="419.4" text-anchor="middle" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,905</text>
+<text x="962.9" y="532" text-anchor="middle" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">2026</text>
+</svg>

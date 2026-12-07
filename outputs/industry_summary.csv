@@ -1,0 +1,24 @@
+industry,layoff_events,companies,employees_laid_off,average_percentage_laid_off,share_of_employees_pct
+Education,30,15,9669,46.3,26.3
+Transportation,13,5,5570,33.6,15.2
+Retail,36,23,5351,40.6,14.6
+Food,17,7,4315,28.2,11.7
+Consumer,13,7,3068,41.0,8.4
+Finance,32,24,2147,39.2,5.8
+Fitness,5,4,1290,16.0,3.5
+Healthcare,9,9,1237,42.9,3.4
+Media,8,4,923,37.0,2.5
+Other,7,7,830,54.0,2.3
+Logistics,2,2,550,18.0,1.5
+Marketing,7,3,408,15.0,1.1
+Support,3,3,257,15.0,0.7
+Real Estate,1,1,250,,0.7
+AI,5,3,230,28.0,0.6
+Recruiting,1,1,200,40.0,0.5
+Crypto,3,3,144,60.0,0.4
+Hr,2,2,120,20.0,0.3
+Sales,2,2,106,100.0,0.3
+Energy,2,1,70,30.0,0.2
+Manufacturing,1,1,0,100.0,0.0
+Product,1,1,0,100.0,0.0
+Travel,1,1,0,,0.0

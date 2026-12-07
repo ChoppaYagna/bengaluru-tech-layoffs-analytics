@@ -1,0 +1,25 @@
+Reported Layoffs =
+SUM ( 'Layoff Events'[Employees Laid Off] )
+
+Layoff Events =
+COUNTROWS ( 'Layoff Events' )
+
+Companies =
+DISTINCTCOUNT ( 'Layoff Events'[Company] )
+
+Industries =
+DISTINCTCOUNT ( 'Layoff Events'[Industry] )
+
+Events With Headcount =
+COUNTROWS (
+    FILTER ( 'Layoff Events', 'Layoff Events'[Headcount Reported] = TRUE )
+)
+
+Headcount Coverage =
+DIVIDE ( [Events With Headcount], [Layoff Events] )
+
+Avg Reported Event =
+AVERAGE ( 'Layoff Events'[Employees Laid Off] )
+
+Largest Reported Event =
+MAX ( 'Layoff Events'[Employees Laid Off] )

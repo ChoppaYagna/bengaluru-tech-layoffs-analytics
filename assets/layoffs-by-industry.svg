@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="1100" height="560" rx="24" fill="#FFFFFF"/>
+<text x="36" y="48" font-family="Segoe UI,Arial" font-size="30" font-weight="700" fill="#0B1F3A">Layoffs by industry</text>
+<text x="36" y="78" font-family="Segoe UI,Arial" font-size="17" fill="#64748B">Top 10 industries by reported employees laid off</text>
+<text x="236" y="129.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Education</text>
+<rect x="250" y="110.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="110.0" width="696.4" height="26.5" rx="8" fill="#0EA5A4"/>
+<text x="956.4" y="129.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">9,669</text>
+<text x="236" y="167.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Transportation</text>
+<rect x="250" y="148.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="148.5" width="401.2" height="26.5" rx="8" fill="#F97316"/>
+<text x="661.2" y="167.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">5,570</text>
+<text x="236" y="206.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Retail</text>
+<rect x="250" y="187.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="187.0" width="385.4" height="26.5" rx="8" fill="#7C3AED"/>
+<text x="645.4" y="206.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">5,351</text>
+<text x="236" y="244.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Food</text>
+<rect x="250" y="225.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="225.5" width="310.8" height="26.5" rx="8" fill="#F5B301"/>
+<text x="570.8" y="244.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">4,315</text>
+<text x="236" y="283.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Consumer</text>
+<rect x="250" y="264.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="264.0" width="221.0" height="26.5" rx="8" fill="#0891B2"/>
+<text x="481.0" y="283.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">3,068</text>
+<text x="236" y="321.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Finance</text>
+<rect x="250" y="302.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="302.5" width="154.6" height="26.5" rx="8" fill="#DB2777"/>
+<text x="414.6" y="321.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">2,147</text>
+<text x="236" y="360.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Fitness</text>
+<rect x="250" y="341.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="341.0" width="92.9" height="26.5" rx="8" fill="#16A34A"/>
+<text x="352.9" y="360.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,290</text>
+<text x="236" y="398.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Healthcare</text>
+<rect x="250" y="379.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="379.5" width="89.1" height="26.5" rx="8" fill="#2563EB"/>
+<text x="349.1" y="398.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">1,237</text>
+<text x="236" y="437.25" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Media</text>
+<rect x="250" y="418.0" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="418.0" width="66.5" height="26.5" rx="8" fill="#9333EA"/>
+<text x="326.5" y="437.25" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">923</text>
+<text x="236" y="475.75" text-anchor="end" font-family="Segoe UI,Arial" font-size="17" fill="#172B45">Other</text>
+<rect x="250" y="456.5" width="780" height="26.5" rx="8" fill="#EEF3F8"/>
+<rect x="250" y="456.5" width="59.8" height="26.5" rx="8" fill="#EA580C"/>
+<text x="319.8" y="475.75" font-family="Segoe UI,Arial" font-size="16" font-weight="700" fill="#172B45">830</text>
+</svg>

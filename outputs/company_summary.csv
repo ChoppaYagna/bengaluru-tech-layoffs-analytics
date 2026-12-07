@@ -1,0 +1,130 @@
+company,industry,layoff_events,employees_laid_off,latest_layoff_date
+Byju's,Education,4,5500,2024-04-02
+Swiggy,Food,6,3280,2024-01-25
+Ola,Transportation,5,2980,2024-04-29
+Unacademy,Education,5,1750,2024-07-02
+Flipkart,Retail,4,1640,2026-03-06
+Ola Electric,Transportation,2,1500,2025-03-03
+Vedantu,Education,4,1109,2022-12-07
+Livspace,Consumer,1,1000,2026-02-20
+Curefit,Fitness,2,920,2020-07-17
+Meesho,Retail,4,901,2023-05-05
+ShareChat,Consumer,3,800,2023-12-20
+Udaan,Retail,3,630,2023-12-18
+MFine,Healthcare,1,600,2022-05-21
+Uber,Transportation,1,600,2020-05-26
+Dunzo,Food,5,600,2024-08-31
+Livspace,Retail,2,550,2023-03-17
+VerSe Innovation,Media,2,500,2025-05-18
+Bounce,Transportation,4,490,2023-01-06
+Mobile Premier League,Consumer,2,400,2025-09-01
+GamesKraft,Consumer,2,400,2025-11-10
+Pocket FM,Media,3,375,2026-05-06
+Simpl,Finance,4,360,2025-10-01
+Porter,Logistics,1,350,2025-11-04
+MPL,Consumer,1,350,2023-08-08
+Sea,Retail,1,350,2022-03-30
+Clear,Finance,2,335,2025-08-01
+SAP Labs,Other,1,300,2023-02-24
+Tekion,Other,1,300,2023-08-02
+Trell,Retail,1,300,2022-03-15
+BeepKart,Retail,2,280,2025-08-23
+FrontRow,Education,4,275,2023-07-10
+Opendoor,Real Estate,1,250,2026-06-10
+ZestMoney,Finance,2,250,2023-12-05
+Rupeek,Finance,2,230,2022-09-07
+DealShare,Retail,2,230,2023-09-21
+Simplilearn,Education,1,200,2023-12-07
+MediBuddy,Healthcare,1,200,2023-01-20
+BlackBuck,Logistics,1,200,2020-04-17
+Navi Technologies,Finance,1,200,2023-07-13
+Hirect,Recruiting,1,200,2022-11-28
+Cuemath,Education,2,200,2023-08-26
+MyGate,Other,1,200,2023-02-20
+Ninjacart,Food,1,200,2021-02-23
+Furlenco,Retail,1,180,2022-03-26
+Inmobi,Marketing,2,175,2024-01-11
+Mojocare,Healthcare,1,170,2023-06-17
+Crejo.Fun,Education,1,170,2022-06-30
+Krutrim,AI,3,170,2026-07-28
+Happay,Finance,1,160,2023-05-12
+ShareChat,Marketing,3,158,2025-01-15
+Vah Vah!,Education,1,150,2023-04-30
+HealthifyMe,Fitness,1,150,2022-12-03
+Scaler,Education,1,150,2024-04-10
+HealthifyMe,Healthcare,1,150,2024-04-27
+Exotel,Support,1,142,2023-01-17
+Captain Fresh,Food,1,120,2023-01-15
+Cure.fit,Fitness,1,120,2024-01-23
+Koo,Consumer,3,118,2024-07-02
+Skit.ai,Support,1,115,2023-01-12
+Teachmint,Education,2,115,2023-05-05
+Astra,Sales,1,106,2025-07-28
+Cult.fit,Fitness,1,100,2024-01-24
+Cashfree Payments,Finance,1,100,2023-01-12
+Bright Money,Finance,1,100,2022-07-15
+Jodo,Finance,1,100,2023-11-20
+Polygon,Crypto,1,100,2023-02-21
+Licious,Food,1,80,2024-02-09
+Pagarbook,Hr,1,80,2021-07-26
+Dukaan,Retail,3,79,2023-07-11
+Airmeet,Marketing,2,75,2024-03-19
+Bolt.Earth,Energy,2,70,2024-04-06
+Klub,Finance,1,60,2024-11-29
+Omuni,Retail,1,60,2023-08-30
+Whatfix,AI,1,60,2025-12-09
+Graphy,Education,1,50,2023-10-26
+Myntra,Retail,1,50,2023-07-26
+Chingari,Media,2,48,2023-08-24
+Open,Finance,1,47,2023-04-20
+CoinSwitch,Crypto,1,44,2023-08-28
+Khatabook,Finance,1,42,2023-09-01
+Practo,Healthcare,1,41,2023-04-08
+Dozee,Healthcare,1,40,2024-09-02
+Navi,Finance,1,40,2020-06-17
+Relevel,Hr,1,40,2023-01-10
+Plum,Healthcare,1,36,2022-11-09
+ApnaMart,Food,1,35,2026-05-06
+HomeLane,Retail,1,30,2023-03-06
+Fi.Money,Finance,2,30,2026-02-10
+Mensa Brands,Retail,1,30,2023-05-30
+Xiaomi India,Other,1,30,2023-06-29
+Tickertape,Finance,1,29,2023-04-27
+HighRadius,Finance,1,25,2022-11-09
+BlissClub,Retail,1,21,2024-02-09
+Virgio,Retail,1,20,2023-10-25
+FamPay,Finance,2,18,2023-08-02
+Smallcase,Finance,1,15,2023-03-21
+Instamojo,Finance,1,6,2020-04-02
+Increff,Retail,1,0,2023-08-01
+PhableCare,Healthcare,1,0,2023-02-14
+OSlash,Other,1,0,2023-11-09
+Log 9 Materials,Manufacturing,1,0,2025-05-02
+NeuroPixel.AI,Retail,1,0,2026-04-03
+Nova Benefits,Healthcare,1,0,2022-06-28
+Ohm Mobility,Transportation,1,0,2025-07-24
+Muvin,Finance,1,0,2024-02-05
+Velocity,Finance,1,0,2023-09-15
+Billion Hearts,Consumer,1,0,2026-07-07
+Bikayi,Retail,1,0,2022-07-28
+Alle,Retail,1,0,2026-01-13
+Akudo,Finance,1,0,2023-09-20
+WeTrade,Crypto,1,0,2023-02-09
+Actyv.ai,Finance,1,0,2023-08-02
+Qyuki,Other,1,0,2023-06-29
+ShopX,Retail,1,0,2022-08-22
+Saarthi.ai,Support,1,0,2023-07-20
+ReshaMandi,Food,2,0,2024-08-20
+Flynote,Travel,1,0,2020-05-01
+Protonn,Other,1,0,2022-01-20
+Stoa,Education,1,0,2024-11-12
+DUX Education,Education,1,0,2023-02-28
+Covrzy,Finance,1,0,2026-03-31
+CoRover,AI,1,0,2024-04-03
+Capillary,Retail,1,0,2020-04-02
+SuperLearn,Education,1,0,2022-06-21
+CodeParrot,Product,1,0,2025-07-17
+Bluelearn,Education,1,0,2024-07-22
+Blip,Retail,1,0,2025-07-12
+Bluepad,Media,1,0,2023-04-13
+Toplyne,Sales,1,0,2024-10-11
